@@ -1,0 +1,10 @@
+{
+  "imgsz": 480,
+  "classes": [
+    "utility pole",
+    "electric pole",
+    "concrete pole",
+    "telephone pole"
+  ],
+  "source": "yolov8s-worldv2.pt"
+}

@@ -1,0 +1,27 @@
+<!-- PoleCheck app icon source. 108×108 = Android adaptive-icon canvas; keep artwork inside the
+     central 66×66 safe zone (21..87). Android uses the matching vector drawables in
+     res/drawable/ic_launcher_*.xml; PNG fallbacks are rendered from this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e40af"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect id="background" width="108" height="108" fill="url(#bg)"/>
+  <g id="foreground" transform="translate(-6 0)" stroke-linecap="round" fill="none">
+    <!-- tilt angle wedge between true vertical and the pole -->
+    <path d="M46 86L46 44A42 42 0 0 1 56.87 45.43Z" fill="#fb923c" opacity="0.9"/>
+    <!-- plumb line (true vertical) -->
+    <path d="M46 22v5M46 31v5M46 40v5M46 49v5M46 58v5M46 67v5M46 76v5" stroke="#22d3ee" stroke-width="3"/>
+    <!-- ground -->
+    <path d="M30 87h46" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+    <!-- pole, leaning 15° -->
+    <path d="M46 86L62.05 26.11" stroke="#ffffff" stroke-width="7"/>
+    <!-- cross-arm -->
+    <path d="M45.23 30.92L74.21 38.68" stroke="#ffffff" stroke-width="4.5"/>
+    <!-- insulators -->
+    <circle cx="46.27" cy="27.06" r="3.4" fill="#fb923c"/>
+    <circle cx="75.25" cy="34.82" r="3.4" fill="#fb923c"/>
+  </g>
+</svg>

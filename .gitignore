@@ -1,0 +1,16 @@
+# Python environment
+ml/.venv/
+__pycache__/
+*.pyc
+
+# Downloaded third-party tools (COLMAP, ffmpeg, uv) - reinstall locally, see ml/README
+ml/tools/
+
+# Large model weights - re-download / regenerate with ml/export_pole_model.py
+ml/weights/
+ml/*.pt
+ml/*.onnx
+
+# Photogrammetry input videos and generated results
+ml/photogrammetry/inbox/
+ml/photogrammetry/results/
